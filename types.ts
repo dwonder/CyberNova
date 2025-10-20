@@ -1,4 +1,3 @@
-
 import { ReactNode } from 'react';
 
 export interface Service {
@@ -24,4 +23,10 @@ export interface CaseStudy {
 export interface NavLink {
   href: string;
   label: string;
+}
+
+export interface ChatMessage {
+  id: number;
+  sender: 'bot' | 'user';
+  content: ReactNode;
 }
