@@ -56,12 +56,15 @@ const Chatbot: React.FC = () => {
       switch (option) {
         case 'procurement':
           responseText = "A wise choice. Intelligent procurement is the backbone of a resilient enterprise. I've located our resources on building digital supply chain ecosystems for you.";
+          href = '#services';
           break;
         case 'marketing':
           responseText = "Affirmative. Leveraging AI in marketing is critical for growth. I'll direct you to our information on building predictive, personalized marketing engines.";
+          href = '#work';
           break;
         case 'cybersecurity':
           responseText = "Understood. A proactive security posture is non-negotiable in today's threat landscape. Here is the data on our Zero Trust and XDR frameworks.";
+          href = '#about';
           break;
         default:
           responseText = "I can help you navigate our solutions for Procurement, Marketing, or Cybersecurity.";
